@@ -183,3 +183,57 @@ textarea {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+
+/* Global Mobile Responsive Fix */
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+#root,
+main,
+section {
+  min-width: 0;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .form-row,
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .form-group,
+  .contact-info,
+  .contact-form-wrapper {
+    min-width: 0;
+    width: 100%;
+  }
+
+  input,
+  textarea,
+  select {
+    max-width: 100%;
+  }
+}

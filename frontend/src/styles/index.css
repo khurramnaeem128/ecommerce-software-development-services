@@ -2651,3 +2651,102 @@ img {
     padding: 23px;
   }
 }
+
+
+
+
+/* =================================
+   MOBILE OVERFLOW FIX
+================================= */
+
+@media (max-width: 800px) {
+  .container,
+  .hero-grid,
+  .hero-content,
+  .hero-visual,
+  .intro-grid,
+  .services-grid,
+  .process-grid,
+  .contact-grid,
+  .footer-top {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .hero-grid > *,
+  .intro-grid > *,
+  .services-grid > *,
+  .process-grid > *,
+  .contact-grid > *,
+  .footer-top > * {
+    min-width: 0;
+  }
+
+  .hero-visual {
+    width: 100%;
+    overflow: visible;
+  }
+
+  .floating-card-one {
+    right: 5px;
+  }
+
+  .floating-card-two {
+    left: 5px;
+  }
+
+  .dashboard-card {
+    width: calc(100% - 20px);
+    max-width: 430px;
+  }
+
+  .section-heading > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 540px) {
+  .hero-content h1 {
+    overflow-wrap: anywhere;
+  }
+
+  .eyebrow {
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .dashboard-stats div {
+    min-width: 0;
+    padding: 10px 5px;
+    overflow-wrap: anywhere;
+  }
+
+  .dashboard-stats strong {
+    font-size: 10px;
+  }
+
+  .dashboard-stats span {
+    font-size: 8px;
+  }
+
+  .dashboard-bottom {
+    gap: 10px;
+  }
+
+  .floating-card {
+    max-width: calc(100% - 20px);
+  }
+
+  .chat-widget {
+    right: 15px;
+    max-width: calc(100vw - 30px);
+  }
+}
