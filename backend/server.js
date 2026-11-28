@@ -75,7 +75,12 @@ app.use((req, res) => {
   })
 })
 
-// Start backend
-app.listen(PORT, () => {
-  console.log(`CommerceCraft backend running on port ${PORT}`)
-})
+// Local development server
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`CommerceCraft backend running on port ${PORT}`)
+  })
+}
+
+// Export Express app for Vercel
+module.exports = app
